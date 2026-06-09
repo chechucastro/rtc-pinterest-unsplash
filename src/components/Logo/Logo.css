@@ -1,0 +1,14 @@
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    flex-shrink: 0; /*! No quiero que se encoja el logo. */
+}
+
+.logo img {
+    display: block;
+}
